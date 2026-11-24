@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chính sách quyền riêng tư — Tree Ebook</title>
+  <meta name="description" content="Tree Ebook dùng Google Drive của bạn thế nào: chỉ đọc những tệp sách bạn tự chọn và lưu tiến độ đọc trong thư mục riêng của app.">
+  <meta name="theme-color" content="#14382a">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css?v=20261124a">
+  <style>
+    .policy { max-width: 760px; margin: 0 auto; padding: 40px 0 64px; }
+    .policy h1 { font-size: clamp(28px, 5vw, 38px); margin: 0 0 6px; }
+    .policy h2 { font-size: 21px; margin: 34px 0 10px; }
+    .policy p, .policy li { line-height: 1.7; }
+    .policy ul { padding-left: 22px; }
+    .policy .updated { color: var(--muted); margin: 0 0 24px; }
+    .policy .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+    .policy code { background: var(--line); border-radius: 6px; padding: 1px 6px; font-size: .92em; }
+    .policy .en { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./" aria-label="Tree Ebook — trang chủ">
+        <img src="icons/icon-192.png" alt="" width="36" height="36">
+        <span>Tree Ebook<small>của Trình Đỗ</small></span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="https://app.dvt-treebook.com/">Mở app</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="policy">
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="updated">Cập nhật ngày 24/11/2026 · Áp dụng cho app Tree Ebook tại <b>app.dvt-treebook.com</b></p>
+
+      <div class="card">
+        <p><b>Tóm tắt:</b> Tree Ebook chỉ đọc những tệp sách <b>bạn tự chọn</b> trên Google Drive, và lưu tiến độ đọc trong <b>thư mục riêng, ẩn của app</b> trên chính Drive của bạn. Chúng tôi <b>không có máy chủ</b> lưu dữ liệu của bạn, không bán, không chia sẻ và không dùng dữ liệu để quảng cáo.</p>
+      </div>
+
+      <h2>1. Dữ liệu app dùng từ tài khoản Google của bạn</h2>
+      <p>Khi bạn bấm <b>Đăng nhập Google</b>, app xin các quyền sau:</p>
+      <ul>
+        <li><b>Địa chỉ email</b> (<code>openid</code>, <code>email</code>): chỉ để hiện bạn đang đăng nhập tài khoản nào.</li>
+        <li><b>Tệp bạn chọn</b> (<code>drive.file</code>): app chỉ thấy và tải được những tệp sách bạn tự chọn trong cửa sổ chọn tệp của Google (Google Picker). App <b>không xem được</b> các tệp khác trong Drive của bạn.</li>
+        <li><b>Thư mục dữ liệu riêng của app</b> (<code>drive.appdata</code>): app lưu một tệp <code>progress.json</code> chứa tiến độ đọc (tên sách, vị trí đang đọc, phần trăm, tên thiết bị, thời điểm) và các tuỳ chọn của bạn. Thư mục này ẩn, chỉ Tree Ebook đọc được, và nằm trong Drive của chính bạn.</li>
+      </ul>
+
+      <h2>2. App dùng dữ liệu đó để làm gì</h2>
+      <ul>
+        <li>Mở và hiển thị sách bạn chọn để đọc, nghe đọc to.</li>
+        <li>Đồng bộ trang đang đọc giữa các thiết bị bạn đăng nhập cùng tài khoản.</li>
+      </ul>
+      <p>Việc Tree Ebook sử dụng và chuyển dữ liệu nhận được từ các API của Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Chính sách dữ liệu người dùng của Google API Services</a>, bao gồm các yêu cầu về Sử dụng có giới hạn (Limited Use).</p>
+
+      <h2>3. Dữ liệu được lưu ở đâu</h2>
+      <ul>
+        <li><b>Trên thiết bị của bạn:</b> tệp sách đã tải, tiến độ, cài đặt được lưu trong bộ nhớ trình duyệt (IndexedDB, localStorage). Bạn xoá bằng cách xoá sách trong app hoặc xoá dữ liệu trang web.</li>
+        <li><b>Trên Google Drive của bạn:</b> tệp <code>progress.json</code> trong thư mục dữ liệu riêng của app.</li>
+        <li>Tree Ebook <b>không có máy chủ riêng</b> và không gửi dữ liệu của bạn cho bên thứ ba nào.</li>
+      </ul>
+
+      <h2>4. Thư viện chung</h2>
+      <p>Thư viện sách chung là một thư mục Google Drive của chủ app. Khi bạn bấm <b>Xin vào thư viện</b>, trang Google Drive mở ra và bạn tự gửi yêu cầu quyền truy cập qua Google. Chủ thư viện sẽ thấy email của bạn trong yêu cầu đó, như mọi yêu cầu chia sẻ trên Google Drive.</p>
+
+      <h2>5. Giọng đọc</h2>
+      <p>Mặc định app dùng giọng đọc có sẵn trên thiết bị. Nếu bạn tự nhập khoá Google Cloud Text-to-Speech, đoạn văn đang đọc được gửi tới dịch vụ đó của Google để tạo âm thanh, theo điều khoản của Google Cloud.</p>
+
+      <h2>6. Thu hồi quyền và xoá dữ liệu</h2>
+      <ul>
+        <li>Đăng xuất trong app: bấm vào tài khoản ở góc trên → <b>Đăng xuất</b>.</li>
+        <li>Thu hồi quyền của app: vào <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> → Tree Ebook → <b>Xoá quyền truy cập</b>. Dữ liệu trong thư mục riêng của app trên Drive sẽ được Google xoá theo.</li>
+      </ul>
+
+      <h2>7. Liên hệ</h2>
+      <p>Câu hỏi về quyền riêng tư: <a href="mailto:dovantrinh@gmail.com">dovantrinh@gmail.com</a></p>
+
+      <section class="en" lang="en">
+        <h2>Privacy Policy (English summary)</h2>
+        <p>Tree Ebook is a reading app at app.dvt-treebook.com. When you sign in with Google it requests: your email address (to show which account is signed in); <code>drive.file</code>, to open only the book files you explicitly pick with the Google Picker; and <code>drive.appdata</code>, to store a small <code>progress.json</code> file with your reading positions and settings in the app's hidden data folder in your own Drive. This data is used only to display your books and to sync your reading position across your devices. Tree Ebook has no server of its own; it does not sell, share or use your data for advertising, and transfers no data to third parties. Books you open are stored locally in your browser.</p>
+        <p>Tree Ebook's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+        <p>You can revoke access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Contact: <a href="mailto:dovantrinh@gmail.com">dovantrinh@gmail.com</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="brand small"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Tree Ebook<small>của Trình Đỗ</small></span></div>
+      <nav aria-label="Liên kết cuối trang"><a href="./">Trang chủ</a><a href="https://app.dvt-treebook.com/">Mở app</a><a href="privacy.html">Quyền riêng tư</a></nav>
+      <p class="muted">© 2026 Trình Đỗ</p>
+    </div>
+  </footer>
+</body>
+</html>
