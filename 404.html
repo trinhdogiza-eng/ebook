@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tree Ebook</title>
+  <script>
+    // Kho sách cũ đã gỡ: link cũ của bản app cũ (/app/...) → app mới; mọi link khác → trang giới thiệu
+    location.replace(/^\/app(\/|$)/.test(location.pathname) ? 'https://app.dvt-treebook.com/' : '/');
+  </script>
+  <style>body{font-family:system-ui,sans-serif;background:#f7f3ea;color:#14382a;display:grid;place-items:center;min-height:100vh;margin:0}</style>
+</head>
+<body><p>Đang chuyển tới <a href="/">trang Tree Ebook</a>…</p></body>
+</html>
